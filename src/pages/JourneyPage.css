@@ -1,0 +1,195 @@
+.journey-root {
+  --j-bg: #0b1120;
+  --j-card: #111827;
+  --j-border: #1f2937;
+  --j-text: #e5e7eb;
+  --j-accent: #38bdf8;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  color: var(--j-text);
+}
+
+.journey-root .card {
+  background: var(--j-card);
+  border: 1px solid var(--j-border);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+}
+
+.journey-root .header h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+.journey-root .subtitle {
+  opacity: 0.85;
+  margin: 0;
+}
+
+.journey-root .topic-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--j-border);
+  background: #0f172a;
+  color: var(--j-text);
+  padding: 0.75rem;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.journey-root .generate-btn,
+.journey-root .player-next-btn {
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.journey-root .input-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.journey-root .message {
+  color: #fbbf24;
+}
+
+.journey-root .journey-ai-badge {
+  font-size: 0.85rem;
+  color: #a5b4fc;
+}
+
+.journey-root .player-progress {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.journey-root .player-scoreboard {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.journey-root .progress-track {
+  height: 8px;
+  background: #1f2937;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.journey-root .progress-fill {
+  height: 100%;
+  background: var(--j-accent);
+}
+
+.journey-root .timer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: #0f172a;
+  margin: 1rem 0;
+}
+
+.journey-root .timer--warning {
+  background: #422006;
+}
+
+.journey-root .timer--critical {
+  background: #450a0a;
+}
+
+.journey-root .option-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 0.5rem 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--j-border);
+  background: #0f172a;
+  color: var(--j-text);
+  cursor: pointer;
+}
+
+.journey-root .option-btn--selected {
+  border-color: var(--j-accent);
+}
+
+.journey-root .player-text-input,
+.journey-root .player-textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--j-border);
+  background: #0f172a;
+  color: var(--j-text);
+  padding: 0.65rem;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.journey-root .player-feedback {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.journey-root .player-feedback--correct {
+  background: #052e16;
+}
+
+.journey-root .player-feedback--incorrect {
+  background: #450a0a;
+}
+
+.journey-root .achievement-badge {
+  border: 1px solid var(--j-border);
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  margin: 0.35rem 0;
+}
+
+.journey-root .report-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.journey-root .report-stat {
+  background: #0f172a;
+  padding: 0.75rem;
+  border-radius: 10px;
+}
+
+.journey-root .report-stat--highlight {
+  border: 1px solid var(--j-accent);
+}
+
+.journey-root .report-answer-item {
+  border-top: 1px solid var(--j-border);
+  padding: 1rem 0;
+}
+
+.journey-root .report-result--correct {
+  color: #4ade80;
+}
+
+.journey-root .report-result--incorrect {
+  color: #f87171;
+}
+
+@media print {
+  .app-shell-nav,
+  .ai-fab {
+    display: none !important;
+  }
+}
